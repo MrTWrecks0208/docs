@@ -5,9 +5,9 @@
 <summary>🔍 Overview</summary><br/>
 
 
-**Scrubadub** is a real-time text scrubbing tool which allows you to create any number of rules using regular expressions, strings, and/or patterns to find and replace as many strings or patterns as needed within a large body of text. Think of it as a \[theoretically\] limitless Find & Replace tool.
+**Scrubadub** is a text scrubbing tool which allows you to create any number of rules using regular expressions (regex), strings, and/or other patterns to find and replace text in real-time. Think of it as a \[theoretically\] limitless Find & Replace tool.
 
-#### Key Principles
+#### Key Features
 - **Sequential Execution**: Rules run in order from top to bottom. Each rule operates on the transformed output of the rule that precedes it.
 - **Real-Time Visual Validation**: Text matching your active rules is highlighted in real-time in the source viewer with high-contrast badges.
 - **AI Rule Generator**: Describe what you want to extract or redact in natural language, and the integrated Gemini AI will generate, validate, and explain the regex pattern for you.
@@ -27,15 +27,15 @@ The Scrubadub workspace is organized into two primary columns below the top head
 ├──────────────────────────────────────────────────────────────────────────────────┤
 |  Rule Sets                                                                       |
 ├─────────────────────────────────────────┬────────────────────────────────────────┤
-│  LEFT COLUMN (Editor Panels)            │  RIGHT COLUMN (Rules Management)       │
+│  LEFT COLUMN (Text Panels)              │  RIGHT COLUMN (Rules Management)       │
 │                                         │                                        │
-│  1. Source Input (Top)                  │  1. AI Rule Generator                  │
+│  1. Source Input                Clear   │  1. AI Rule Generator                  │
 │     - Raw text editor                   │     - Prompt-to-regex generator        │
-│     - Live match highlighting overlay   │                                        │
-│     - Generate Sample Data & Clear      │  2. Rules List                         │
+│     - Real-time match highlighting      │                                        │
+│     - Generate Sample Data              │  2. Rules List                         │
 │                                         │     - Add Rule & Save Rule Set actions │
-│  2. Scrubbed Output (Bottom)            │     - Ordered regex rules cards        │
-│     - Real-time sanitized result        │     - Renaming, Patterns, Flags,       │
+│  2. Scrubbed Output     Copy Download   │     - Ordered regex rules cards        │
+│     - Real-time scrubbed result         │     - Renaming, Patterns, Flags,       │
 │     - Copy & Download actions           │       Replace With, & Enable/Disable   │
 │     - Matches & character stats         │                                        │
 └─────────────────────────────────────────┴────────────────────────────────────────┘
