@@ -71,7 +71,7 @@ The Scrubadub workspace is organized into two primary columns below the top head
 - Matches from active rules are rendered with distinct visual highlight boxes, allowing you to verify exactly what will be modified before you export your data.
 
 #### Generate Sample Data
-- To test rules immediately without exposing real customer data or searching for test files, click the **`Generate Sample Data`** button above the source editor.
+- To test rules immediately without exposing real customer data or searching for test files, click the **`Generate Sample Data`** button in the bottom right-hand corner of the Source Input panel.
 - Scrubadub automatically injects structured test data tailored to your active rules (including realistic mock emails, phone numbers, IP addresses, JSON objects, or server logs)
 
 ### Scrubbed Output
