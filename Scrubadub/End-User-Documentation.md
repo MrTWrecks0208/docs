@@ -63,8 +63,8 @@ The Scrubadub workspace is organized into two primary columns below the top head
 <summary>🚀 Getting Started</summary>
 
 ### Source Input
-  The **Source Input** pane is on the left-hand side of the screen. Paste your text into the textbox.
-  The engine operates on an ordered list of rules. When text is entered into the Source Input, it passes through Rule 1, then the resulting text is then fed directly into Rule 2, and so on through the end of your active rules.
+  The **Source Input** pane is located on the left-hand side of the screen. Enter your text into the textbox provided.
+  The engine operates on the ordered list of rules you create. Text entered into the Source Input textbox is passed through Rule 1, then the resulting text is fed directly into Rule 2, and so on and so forth through the end of your active rules.
 
 #### Matched Regions
 - As you enter, paste, or edit text in the Source Input, Scrubadub highlights every matched region in real time.
